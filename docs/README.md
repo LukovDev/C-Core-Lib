@@ -20,7 +20,6 @@
 - [`Logger`](logger.md) (`logger.c`, `logger.h`).
 - [`math`](math.md) (`math.h`).
 - [`mm`](mm.md) (`mm.c`, `mm.h`).
-- [`Node`](node.md) (`node.c`, `node.h`).
 - [`Noise`](noise.md) (`noise.c`, `noise.h`).
 - [`Pixmap`](pixmap.md) (`pixmap.c`, `pixmap.h`).
 - [`PLATFORM`](platform.md) (`platform.h`).
