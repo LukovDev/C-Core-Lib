@@ -47,6 +47,7 @@ struct Array {
 - `void Array_insert(Array *arr, size_t index, const void *element)` - Вставка элемента по индексу со сдвигом.
 - `void Array_reverse(Array *arr)` - Переворот массива.
 - `void Array_fill(Array *arr, const void *element, size_t count)` - Заполнить массив элементами.
+- `void Array_resize(Array *arr, size_t new_len)` - Изменить длину массива (при увеличении новые элементы заполняются нулями).
 - `size_t Array_find(Array *arr, const void *element)` - Найти элемент и вернуть его индекс + 1 (счет не с нуля). 0 = нет такого элемента.
 - `void Array_copy(Array *dst, Array *src)` - Копировать массив.
 - `void Array_remove(Array *arr, size_t index, void *out)` - Удаление элемента со сдвигом.
