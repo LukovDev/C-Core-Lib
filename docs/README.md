@@ -1,4 +1,4 @@
-# Руководство по C-Core-Lib (v1.1.0)
+# Руководство по C-Core-Lib (v1.1.2)
 
 ### Описание:
 
@@ -25,7 +25,7 @@
 - [`PLATFORM`](platform.md) (`platform.h`).
 - [`random`](random.md) (`random.c`, `random.h`).
 - [`std`](std.md) (`std.h`).
-- [`Time`](time.md) (`time.h`).
+- [`Time`](time.md) (`time.c`, `time.h`).
 
 #
 
